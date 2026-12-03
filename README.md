@@ -267,7 +267,7 @@ public static void viewReport() {
     <th>Role & Contributions</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/MiKakaela.png" width="80" alt="Martina Mykaela Myles Delute"/></td>
+    <td><img src="https://github.com/MiKakaela.jpg" width="80" alt="Martina Mykaela Myles Delute"/></td>
     <td><b>Martina Mykaela Myles Delute</b><br><a href="https://github.com/MiKakaela">@MiKakaela</a></td>
     <td><b>Lead Programmer</b><br>• Developed the core Java codebase (Main, Event, Product, Order, and Profit), including inventory, pre-order, and profit logic<br>• Implemented .txt file persistence, input validation, and exception handling across the system</td>
   </tr>
